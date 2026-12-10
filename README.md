@@ -1,50 +1,79 @@
-# Rishav Nath Pati
+<div align="center">
 
-**Software Engineer at [Convai](https://convai.com), working on the Unity SDK for real-time conversational AI.**
+# Hi 👋, I'm Rishav Nath Pati
 
-I build cross-platform C# SDKs and the real-time systems underneath them: WebRTC transport, voice pipelines and multimodal AI characters that run on desktop, mobile, WebGL and XR. Based in Bengaluru, India.
+### Software Engineer @ [Convai](https://convai.com/)
 
-[LinkedIn](https://www.linkedin.com/in/rishav-n-67223bb9/) · [Email](mailto:patirishavnath@gmail.com) · [Stack Overflow](https://stackoverflow.com/users/9881499/rishav-nath-pati) · [Dev.to](https://dev.to/rishavnathpati) · [Twitter](https://twitter.com/rishavnathpati)
+**Unity SDK · Real-Time AI · 2D/3D · AR/VR** &nbsp;|&nbsp; `C# > Python > Java > C > C++`
 
-## At Convai
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=435&lines=Software+Engineer+%40+Convai;Unity+SDK+Specialist;Real-Time+Conversational+AI;AR%2FVR+Enthusiast;Always+Learning%2C+Always+Coding" alt="Typing SVG" />
 
-I joined as an intern in August 2023 and have been full-time since April 2024. The Unity SDK lets a game character listen, see, talk back and act in real time. My work on it covers:
+Software engineer with 3+ years of professional experience in Unity SDK development. At [Convai](https://convai.com/) I work on the Unity SDK that brings real-time conversational AI characters to desktop, mobile, WebGL and XR. My passion lies in creating immersive experiences through game development.
 
-- **Transport:** LiveKit/WebRTC rooms, session lifecycle, reconnection, multiplayer and multi-character conversations, native FFI libraries
-- **Voice:** microphone capture, push-to-talk, barge-in, acoustic echo cancellation, buffering and playback on each platform
-- **Characters:** vision context from the scene, actions, identity and memory, lip-sync timed to the audio
-- **SDK design:** developer-facing APIs, dependency composition, transport abstraction, async lifecycle, structured error handling
-- **Releases:** SDK v5.0 release engineering, EditMode/PlayMode regression tests, performance profiling, cross-platform validation
-- **Developer tooling:** MCP-based Unity tooling for coding agents such as Claude Code and Codex
+<img src="https://komarev.com/ghpvc/?username=rishavnathpati&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 
-## Projects
+<a href="https://app.daily.dev/rishavnathpati"><img src="https://api.daily.dev/devcards/v2/oFTMjNScmNdjJKfNy1cOt.png?r=j7r&type=wide" width="652" alt="Rishav Nath Pati's Dev Card"/></a>
 
-| Project | About | Built with |
-|:--|:--|:--|
-| [Realtime Hand Gesture Controlled GUI](https://github.com/rishavnathpati/Realtime-Hand-Gesture-Controlled-GUI) | Move the mouse, click, drag and change the volume with hand gestures from a webcam. The project behind the 2023 paper below. | Python, OpenCV, MediaPipe, TensorFlow Lite |
-| [Netcode Multiplayer](https://github.com/rishavnathpati/Netcode-Multiplayer) | Multiplayer prototypes with server-authoritative spawning, RPCs and network state sync. | C#, Unity, Netcode for GameObjects |
-| [Terminal File Explorer](https://github.com/rishavnathpati/Terminal-File-Explorer) | A terminal file manager written against operating-system calls: navigate, create, copy, move, rename, delete. | C++, Linux, POSIX |
-| [Jade Engine](https://github.com/rishavnathpati/Jade-Engine) | A small 2D game engine built to learn rendering, shaders, and window and input handling. | Java, LWJGL, OpenGL, GLSL |
-| [SOLID in Unity](https://github.com/rishavnathpati/S-O-L-I-D) | The five SOLID principles, each shown through a gameplay example. | C#, Unity |
-| [Beatrex Ball: MuSync](https://github.com/rishavnathpati/Beatrex_Ball_MuSync-Unity-Android) | A hyper-casual Android game that plays to the beat of the music. | C#, Unity |
+[![An image of @rishavnathpati's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/rishavnathpati)](https://holopin.io/@rishavnathpati)
 
-Also: [Yoga Asana Classifier](https://github.com/rishavnathpati/Yoga-Asana-Classifer) · [ShopSavvy](https://github.com/rishavnathpati/ShopSavvy) · [Design Patterns for Game Programming](https://github.com/rishavnathpati/Design-Patterns-for-Game-Programming) · [W-O-R-D-L-Y](https://github.com/rishavnathpati/W-O-R-D-L-Y) · [2048](https://github.com/rishavnathpati/2048-Unity)
+---
 
-## Publications
+## Current Focus
 
-- [Real-Time Computer Vision Based Hand Gesture Recognition](https://doi.org/10.47392/irjash.2023.S052). *International Research Journal on Advanced Science Hub*, May 2023.
-- [Extraction of Brain Tumour from MRI Images using Marker-Based Watershed Transform](https://doi.org/10.15864/jmscm.3304). *Journal of Mathematical Sciences & Computational Mathematics*, April 2022.
+🔭 **Working on:** the Convai Unity SDK for real-time voice, vision and AI characters<br>
+⚡ **Lately into:** WebRTC/LiveKit, voice pipelines and MCP tooling for coding agents<br>
+🌱 **Learning:** Unity/C#, Flutter, Dart, C++<br>
+🤝 **Seeking help with:** C++ and Web Development
 
 ## Skills
 
-| Area | Tools |
-|:--|:--|
-| Core | C#, .NET, Unity, Python, SDK and API design, async programming, automated testing, CI/CD |
-| Real-time | WebRTC, LiveKit, gRPC, streaming audio, AEC, native FFI, multiplayer networking |
-| AI and tooling | Conversational AI, multimodal vision, MCP, OpenCV, MediaPipe, TensorFlow Lite |
-| Also worked with | C/C++, Java, SQL, JavaScript, Linux, Android, OpenGL, AR/VR/XR |
+| Category | Technologies |
+|:--------:|:------------:|
+| Game Development | Unity, C#, AR/VR/XR, Netcode for GameObjects |
+| SDK & Real-Time | SDK/API design, WebRTC, LiveKit, gRPC, streaming audio |
+| AI & Computer Vision | Conversational AI, multimodal vision, MCP, OpenCV, MediaPipe, TensorFlow Lite |
+| Mobile Development | Android, Flutter, Dart |
+| Programming Languages | C#, Python, Java, C++, C |
+| Tools | Git, Linux, Photoshop |
 
-## Education
+## Featured Projects
 
-- MCA, Vellore Institute of Technology, 2022–2024
-- B.Sc. Computer Science, Ramakrishna Mission Residential College, Narendrapur, 2019–2022
+| Project | What it is |
+|:-------:|:----------:|
+| [Jade Engine](https://github.com/rishavnathpati/Jade-Engine) | A custom 2D game engine in Java and OpenGL (on hold, planned to resume soon) |
+| [Realtime Hand Gesture Controlled GUI](https://github.com/rishavnathpati/Realtime-Hand-Gesture-Controlled-GUI) | Control the mouse, clicks and volume with hand gestures from a webcam |
+| [Netcode Multiplayer](https://github.com/rishavnathpati/Netcode-Multiplayer) | Multiplayer prototypes with Unity Netcode for GameObjects |
+| [Terminal File Explorer](https://github.com/rishavnathpati/Terminal-File-Explorer) | A terminal file manager in C++ built on Linux system calls |
+| [Beatrex Ball: MuSync](https://github.com/rishavnathpati/Beatrex_Ball_MuSync-Unity-Android) | A hyper-casual Android game that plays to the beat of the music |
+| [SOLID in Unity](https://github.com/rishavnathpati/S-O-L-I-D) | The five SOLID principles shown through gameplay examples |
+
+## Languages and Tools
+
+<img src="https://skillicons.dev/icons?i=unity,cs,dotnet,py,java,cpp,androidstudio,flutter,dart,opencv,tensorflow,git,linux,ps&perline=7" alt="Unity, C#, .NET, Python, Java, C++, Android, Flutter, Dart, OpenCV, TensorFlow, Git, Linux, Photoshop" />
+
+## GitHub Stats
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rishavnathpati&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rishavnathpati&theme=github" height="180" alt="GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rishavnathpati&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rishavnathpati&theme=github" height="180" alt="Top languages" />
+</picture>
+
+## Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0e75b6?style=for-the-badge)](https://www.linkedin.com/in/rishav-n-67223bb9/)
+[![Twitter](https://img.shields.io/badge/Twitter-0e75b6?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/rishavnathpati)
+[![Dev.to](https://img.shields.io/badge/Dev.to-0e75b6?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/rishavnathpati)
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-0e75b6?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/9881499/rishav-nath-pati)
+[![Email](https://img.shields.io/badge/Email-0e75b6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patirishavnath@gmail.com)
+
+📫 patirishavnath@gmail.com
+
+---
+
+⚡ Fun fact: Code is like humor. When you have to explain it, it's bad.
+
+</div>
