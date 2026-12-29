@@ -6,6 +6,8 @@
 
 **Unity SDK · Real-Time AI · 2D/3D · AR/VR** &nbsp;|&nbsp; `C# > Python > Java > C > C++`
 
+[Portfolio](undefined/) · [Projects](undefined/projects) · [Engineering blog and game devlogs](undefined/blog)
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=435&lines=Software+Engineer+%40+Convai;Unity+SDK+Specialist;Real-Time+Conversational+AI;AR%2FVR+Enthusiast;Always+Learning%2C+Always+Coding" alt="Typing SVG" />
 
 Software engineer with 3+ years of professional experience in Unity SDK development. At [Convai](https://convai.com/) I work on the Unity SDK that brings real-time conversational AI characters to desktop, mobile, WebGL and XR. My passion lies in creating immersive experiences through game development.
